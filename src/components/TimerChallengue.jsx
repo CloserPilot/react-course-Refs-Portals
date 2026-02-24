@@ -4,6 +4,8 @@ import ResultModal from './ResultModal';
 export default function TimerChallengue({ title, targetTime }) {
   //Ref se usa como referencia hacia un elemento que NO renderiza la UI pero
   //es necesario mantenerlo vivo entre instancias
+  //El timer debe de permanecer entre cada renderizado ya que se debe de detener, si no
+  //se crea un nuevo timer entre cada renderizado
   const timer = useRef(null);
 
   //Ref se usa como referencia para tener un elemento del DOM y manipularlo
